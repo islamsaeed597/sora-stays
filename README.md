@@ -2,6 +2,8 @@
 
 SORA is a booking site for architect-designed homes and small stays, with an admin area for the people who run it.
 
+**Live demo:** https://sora-stays-app.vercel.app
+
 ## What you can do
 
 **As a guest**
